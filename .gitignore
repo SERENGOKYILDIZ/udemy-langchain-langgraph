@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Jupyter Notebook checkpoints & outputs (isteğe bağlı: temiz diff için)
+.ipynb_checkpoints/
+# notebooks/output/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs & caches
+*.log
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+
+# Build / packaging
+dist/
+build/
+*.egg-info/
+
+# Local data / vector stores
+chroma_db/
+faiss_index/
+data/raw/
